@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MK Airport Transfers</title>
+  <meta name="description" content="Reliable private hire airport transfers to and from Milton Keynes. Pre-book online, call or WhatsApp.">
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; line-height:1.5; background:#f9f9f9; color:#333; }
+    header { background:#004080; color:#fff; padding:1.25rem; text-align:center; }
+    header h1 { margin:0; }
+    nav { background:#003060; text-align:center; padding:0.5rem; }
+    nav a { color:#fff; margin:0 1rem; text-decoration:none; font-weight:bold; }
+    nav a:hover { text-decoration:underline; }
+    .container { max-width:900px; margin:0 auto; padding:1.5rem; background:#fff; }
+    h2 { color:#004080; margin-top:0; }
+    ul { padding-left:1.25rem; }
+    form input, form textarea { width:100%; padding:0.75rem; margin-bottom:1rem; border:1px solid #ccc; border-radius:6px; }
+    form button { background:#004080; color:#fff; padding:0.75rem 1.5rem; border:none; border-radius:6px; cursor:pointer; }
+    form button:hover { background:#0060c0; }
+    .note { font-size:0.95rem; color:#555; }
+    footer { text-align:center; padding:1rem; background:#003060; color:#fff; margin-top:2rem; }
+    .badge { background:#eef5ff; border:1px solid #c9ddff; padding:0.35rem 0.6rem; border-radius:999px; display:inline-block; font-size:0.85rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>MK Airport Transfers</h1>
+    <p class="badge">Licensed private hire • Milton Keynes</p>
+    <p>Reliable transfers to and from all UK airports</p>
+  </header>
+
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#booking">Booking</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="container">
+    <section id="services" class="services">
+      <h2>Our Services</h2>
+      <p>Comfortable, on-time private hire transfers from Milton Keynes to:</p>
+      <ul>
+        <li>Heathrow Airport</li>
+        <li>Gatwick Airport</li>
+        <li>Luton Airport</li>
+        <li>Stansted Airport</li>
+        <li>Birmingham Airport</li>
+      </ul>
+      <p>Fixed prices, 24/7 availability, professional drivers.</p>
+    </section>
+
+    <section id="booking" class="booking">
+      <h2>Book Your Transfer</h2>
+      <!-- Replace YOUR_FORMSPREE_ID with your actual Formspree form ID -->
+      <form action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST">
+        <input type="text" name="name" placeholder="Full Name" required />
+        <input type="tel" name="phone" placeholder="Phone Number" required />
+        <input type="email" name="email" placeholder="Email Address (optional)" />
+        <input type="text" name="pickup" placeholder="Pickup Address" required />
+        <input type="text" name="dropoff" placeholder="Drop-off (Airport)" required />
+        <input type="datetime-local" name="datetime" required />
+        <textarea name="notes" placeholder="Additional notes (flight number, passengers, etc.)"></textarea>
+        <input type="hidden" name="_subject" value="New Airport Transfer Booking" />
+        <button type="submit">Send Booking Request</button>
+        <p class="note">After you submit, we’ll confirm by phone or email.</p>
+      </form>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact Us</h2>
+      <p><strong>Phone:</strong> <a href="tel:+441234567890">+44 1234 567890</a></p>
+      <p><strong>Email:</strong> <a href="mailto:info@mkairporttransfers.co.uk">info@mkairporttransfers.co.uk</a></p>
+      <p><strong>WhatsApp:</strong> <a href="https://wa.me/441234567890">Chat on WhatsApp</a></p>
+      <p class="note">Include your operator licence number here if required by your council.</p>
+    </section>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 MK Airport Transfers. All rights reserved.</p>
+  </footer>
+</body>
+</html>
