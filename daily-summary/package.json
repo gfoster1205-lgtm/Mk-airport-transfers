@@ -1,0 +1,19 @@
+{
+  "name": "daily-summary",
+  "version": "1.0.0",
+  "description": "Daily email summary tool for MK Airport Transfers bookings",
+  "main": "index.js",
+  "scripts": {
+    "summary": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "gfoster1205@gmail.com",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "imap": "^0.8.19",
+    "mailparser": "^3.9.3",
+    "nodemailer": "^8.0.1"
+  }
+}
